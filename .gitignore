@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific - Large generated files
+*.npy
+*.pth
+*.pkl
+# Keep movie_quotes.json in repository (34MB)
+movie_quotes.json
+
+# Intermediate data files (can be regenerated)
+input_cleaned.txt
+input_final.txt
+input_movie.txt
+antwort_chatbot.txt
+blocks.txt
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Gradio cache
+.gradio/
+
+# Model weights and embeddings (can be regenerated)
+mein_modell_gewichte.pth
+quote_embeddings.npy
+vocab.pkl
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+temp/
+
+# Output files
+output/
+results/
